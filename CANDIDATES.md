@@ -4,7 +4,7 @@ Two recipes were drafted and compared against the judge brief (exact amounts,
 deliciousness, inventiveness beyond cheese slice + soy sauce, beginner clarity,
 concrete variations + anti-soggy tips).
 
-## A — Smoky Miso-Butter Bowl (CHOSEN, 995 chars)
+## A — Smoky Miso-Butter Bowl (CHOSEN, 987 chars)
 
 Miso + butter + smoked paprika for savoury depth, rice vinegar for acid,
 chilli crisp for heat, 80g sliced pork belly, bok choy + sweetcorn, a jammy
